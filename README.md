@@ -2,7 +2,7 @@
 
 # 🌸 Hi, I'm Tripti Jha
 
-🚀 **AI Full Stack Developer&nbsp;|&nbsp;LLM &amp; Machine Learning Enthusiast**
+🌐 **AI Full Stack Developer&nbsp;|&nbsp; 🤖 LLM &amp; Machine Learning Enthusiast**
 
 <hr>
 </div>
@@ -34,7 +34,7 @@ My focus is on **integrating LLMs** into real products, implementing algorithms 
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![Prisma](https://img.shields.io/badge/logo-prisma-blue?logo=prisma&logoColor=f5f5f5)
+![Prisma](https://img.shields.io/badge/-prisma-blue?logo=prisma&logoColor=f5f5f5)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)
@@ -74,6 +74,8 @@ My focus is on **integrating LLMs** into real products, implementing algorithms 
 - 🤖 Advanced LLM architecture & prompt optimization
 - 🔍 Exploring **Generative AI & AI Agents**
 - 🧩 Competitive Programming & DSA mastery
+
+---
 
 ### 🤝 Connect With Me
 - **LinkedIn:** [https://www.linkedin.com/in/tripti27/](https://www.linkedin.com/in/tripti27/)
